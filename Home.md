@@ -1,2 +1,2 @@
 # Technical Design
-[Folder structure]()
+[Folder structure](Folder-structure)
