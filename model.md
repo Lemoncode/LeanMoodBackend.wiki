@@ -9,7 +9,7 @@
  password : string;
 ``` 
 
-## Lean Mood (possibility per company)
+## LeanMood (possibility per company)
 
 ### User
 
