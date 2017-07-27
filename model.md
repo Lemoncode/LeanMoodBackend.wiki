@@ -1,0 +1,32 @@
+# Login model proposal
+
+## Access database:
+
+### Login
+
+```
+ email: string
+ password : string
+``` 
+
+## Lean Mood (possibility per company)
+
+### User
+
+```
+ email: string
+ roles: [admin, trainer, student]
+
+ trainings: [
+    trainingID : string,
+    role: string,
+ ]
+```
+
+### Training
+
+```
+name:string,
+markdownContent: string,
+files[]: ComplexStructure
+```
